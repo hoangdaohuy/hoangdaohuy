@@ -1,23 +1,21 @@
-# Hi, I'm Hoàng (Henry) 👋
+# Chào bạn, mình là Hoàng (Henry) 👋
 
-**Manufacturing & process engineer building small, practical tools with AI.**
+**17+ năm làm sản xuất, giờ tập làm app cùng AI để đời đi làm đỡ rối.**
 
-17+ years in high-volume FDI manufacturing: shop-floor leadership and process engineering, with a degree in Automation Technology.
+## ☕ Morning Career Brief
+App miễn phí cho máy Windows. Mỗi sáng bấm một nút là có:
+- 📰 Tin nghề và những việc cần làm hôm nay
+- 📄 Tạo CV đẹp từ CV cũ
+- 📋 Nhắc bạn đã nộp đơn ở đâu
 
-## What I do
-- **Line reliability:** 8D, 5 Why, Ishikawa, OEE, reaction plans
-- **Process engineering:** PFMEA, Control Plan, SPC, MSA, DOE, IATF 16949
-- **Equipment:** FAT/SAT support, commissioning, validation
-- **People:** training, standard work, coaching
+👉 **[Tải tại đây](https://github.com/hoangdaohuy/MorningCareerBrief/releases/tag/v1.0.0)** · Không cần biết lập trình. Thấy lỗi cứ "méc" mình nhé 🐞
 
-## What I'm building
-I'm not a professional software developer. I build with AI to solve problems I actually meet.
+## Mình làm được gì ở nhà máy
+- **Giữ dây chuyền chạy ổn:** tìm gốc lỗi (8D, 5 Why), theo dõi hiệu suất (OEE)
+- **Làm quy trình:** PFMEA, Control Plan, SPC, IATF 16949
+- **Máy móc mới:** nghiệm thu, chạy thử, đưa vào sản xuất
+- **Con người:** đào tạo, chuẩn hoá thao tác, kèm cặp
 
-- ☕ **Morning Career Brief:** a free Windows app for job seekers in Vietnam: daily job brief, CV builder, application tracker, post drafting. *Coming soon.*
-- 📰 **Morning brief automation:** a scheduled AI workflow that collects news and emails me a summary every morning.
+*Manufacturing & process engineer (17+ years) building small, practical tools with AI.*
 
-## Tiếng Việt
-Mình làm sản xuất hơn 17 năm, giờ học làm công cụ nhỏ cùng AI và chia sẻ lại cho dân văn phòng, sinh viên, người đang tìm việc. Bạn cứ thử và góp ý thẳng nhé.
-
-## Connect
-[LinkedIn](https://www.linkedin.com/in/hoangdaohuy/)
+📫 [LinkedIn](https://www.linkedin.com/in/hoangdaohuy/)
